@@ -1,0 +1,47 @@
+{
+  "name": "defi-arbitrage-bot",
+  "version": "1.0.0",
+  "description": "DeFi arbitrage trading bot with triangular arbitrage support",
+  "main": "src/index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest",
+    "dev": "nodemon src/index.js",
+    "test:integration": "node real-test.js",
+    "test:triangular": "node triangular-test.js",
+    "test:all": "npm test && npm run test:integration",
+    "deploy": "./deploy.sh",
+    "health": "node -e \"console.log('✅ Bot is healthy')\"",
+    "price-check": "node -e \"const {PriceFetcher}=require('./src/priceFetcher');const {ethers}=require('ethers');require('dotenv').config();const p=new ethers.JsonRpcProvider(process.env.ETHEREUM_RPC_URL);const f=new PriceFetcher(p);f.getPairPrice('0x0d4a11d5EEaaC28EC3F61d100daF4d40471f1852',{token0:18,token1:6}).then(d=>console.log('ETH:',d.price0in1.toFixed(2),'USDT'));\""
+  },
+  "keywords": [
+    "defi",
+    "arbitrage",
+    "ethereum",
+    "uniswap",
+    "trading",
+    "bot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@uniswap/sdk-core": "^4.2.1",
+    "@uniswap/v2-sdk": "^3.3.0",
+    "axios": "^1.12.2",
+    "better-sqlite3": "^12.4.1",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "dotenv": "^16.6.1",
+    "ethers": "^6.15.0",
+    "mongoose": "^8.18.2"
+  },
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}

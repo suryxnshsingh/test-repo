@@ -1,0 +1,61 @@
+module.exports = {
+  ETHEREUM: {
+    UNISWAP_V2: {
+      name: 'Uniswap V2',
+      router: '0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D',
+      factory: '0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f',
+      fee: 0.3,
+      pairs: {
+        'WETH-USDT': '0x0d4a11d5EEaaC28EC3F61d100daF4d40471f1852',
+        'WETH-USDC': '0xB4e16d0168e52d35CaCD2c6185b44281Ec28C9Dc',
+        'WETH-DAI': '0xA478c2975Ab1Ea89e8196811F51A7B7Ade33eB11',
+        'WETH-WBTC': '0xBb2b8038a1640196FbE3e38816F3e67Cba72D940',
+        'USDT-DAI': '0xB20bd5D04BE54f870D5C0d3cA85d82b34B836405',
+        'USDC-DAI': '0xAE461cA67B15dc8dc81CE7615e0320dA1A9aB8D5',
+        'USDT-USDC': '0x3041CbD36888bECc7bbCBc0045E3B1f144466f5f',
+        'WBTC-USDT': '0x0de0fa91b6dbab8c8503aaa2d1dfa91a192cb149',
+        'WBTC-USDC': '0x004375Dff511095CC5A197A54140a24eFEF3A416',
+        'LINK-WETH': '0xa2107FA5B38d9bbd2C461D6EDf11B11A50F6b974',
+        'UNI-WETH': '0xd3d2E2692501A5c9Ca623199D38826e513033a17',
+        'MATIC-WETH': '0x819f3450dA6f110BA6Ea52195B3beaFa246062dE'
+      }
+    },
+    SUSHISWAP: {
+      name: 'SushiSwap',
+      router: '0xd9e1cE17f2641f24aE83637ab66a2cca9C378B9F',
+      factory: '0xC0AEe478e3658e2610c5F7A4A2E1777cE9e4f2Ac',
+      fee: 0.3,
+      pairs: {
+        'WETH-USDT': '0x06da0fd433C1A5d7a4faa01111c044910A184553',
+        'WETH-USDC': '0x397FF1542f962076d0BFE58eA045FfA2d347ACa0',
+        'WETH-DAI': '0xC3D03e4F041Fd4cD388c549Ee2A29a9E5075882f',
+        'WETH-WBTC': '0xCEfF51756c56CeFFCA006cD410B03FFC46dd3a58',
+        'USDT-DAI': '0xf80758aB42C3B07dA84053Fd88804bCB6BAA4b5c',
+        'USDC-DAI': '0xAaF5110db6e744ff70fB339DE037B990A20bdace',
+        'USDT-USDC': '0x06da0fd433C1A5d7a4faa01111c044910A184553',
+        'WBTC-USDT': '0xe4e0eab2611788c78b3c2c3a7ed33ff1d1ab0a48',
+        'WBTC-USDC': '0x110492b31c59716AC47337E616804E3E3AdC7Ffe',
+        'LINK-WETH': '0xC40D16476380e4037e6b1A2594cAF6a6cc8Da967',
+        'UNI-WETH': '0xdafd66636e2561b0284edde37e42d192f2844d40',
+        'MATIC-WETH': '0xd56c3d21D1f2F2E0a8aD8E0b27f5BdDE2f3eEF0c'
+      }
+    }
+  },
+  
+  POLYGON: {
+    QUICKSWAP: {
+      name: 'QuickSwap',
+      router: '0xa5E0829CaCEd8fFDD4De3c43696c57F7D7A678ff',
+      factory: '0x5757371414417b8C6CAad45bAeF941aBc7d3Ab32',
+      fee: 0.3,
+      pairs: {}
+    },
+    SUSHISWAP: {
+      name: 'SushiSwap (Polygon)',
+      router: '0x1b02dA8Cb0d097eB8D57A175b88c7D8b47997506',
+      factory: '0xc35DADB65012eC5796536bD9864eD8773aBc74C4',
+      fee: 0.3,
+      pairs: {}
+    }
+  }
+};
