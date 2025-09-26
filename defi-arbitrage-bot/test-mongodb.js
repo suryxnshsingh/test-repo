@@ -15,7 +15,7 @@ async function testMongoDB() {
     
     const mongoConfig = {
       type: 'mongodb',
-      uri: 'mongodb+srv://Suryansh:Yatharth@cluster0.smqkahb.mongodb.net/defi-arbitrage',
+      uri: process.env.MONGODB_URI ,
       maxPoolSize: 10,
       timeoutMs: 5000
     };
